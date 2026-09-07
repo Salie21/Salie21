@@ -8,12 +8,12 @@
 
 | Project | Description | Links |
 |---|---|---|
-| 🎬 **Netflex — Netflix-Inspired Landing Page** | Collapsible FAQ section, video/trailer integration, modern UI styling with HTML & CSS | [GitHub](https://github.com/Salie-ridwaan/netflex) · [GitLab](https://gitlab.com/Salie_ridwaan/netflex) |
-| 🚗 **Tesla-Inspired Landing Page Clone** | Responsive hero, nav, models & footer sections with media-query breakpoints | [GitHub](https://github.com/Salie-ridwaan/tesla-clone) · [GitLab](https://gitlab.com/Salie_ridwaan/tesla-clone) |
-| 📝 **Google Keep Clone** | Full-stack note-taking app — React + Vite, real-time CRUD, dark mode, search & pinning | [GitHub](https://github.com/Salie-ridwaan/google-keep-clone) · [GitLab](https://gitlab.com/Salie_ridwaan/google-keep-clone) |
-| 🛒 **Urban Threads — Online Store** | E-commerce app with Firebase Auth, Firestore, shopping cart & dynamic product rendering | [GitHub](https://github.com/Salie-ridwaan/urban-threads) · [GitLab](https://gitlab.com/Salie_ridwaan/urban-threads) |
-| 🎵 **Spotify Clone** | Front-end recreation of the Spotify UI/UX | [GitHub](https://github.com/Salie-ridwaan/spotify-clone) · [GitLab](https://gitlab.com/Salie_ridwaan/spotify-clone) |
-| ▶️ **YouTube Clone** | Front-end recreation of the YouTube UI/UX | [GitHub](https://github.com/Salie-ridwaan/youtube-clone) · [GitLab](https://gitlab.com/Salie_ridwaan/youtube-clone) |
+| 🎬 **Netflex — Netflix-Inspired Landing Page** | Collapsible FAQ section, video/trailer integration, modern UI styling with HTML & CSS | [GitHub](https://github.com/Salie21/netflex) · [GitLab](https://gitlab.com/Salie_ridwaan/netflex) |
+| 🚗 **Tesla-Inspired Landing Page Clone** | Responsive hero, nav, models & footer sections with media-query breakpoints | [GitHub](https://github.com/Salie21/tesla-clone) · [GitLab](https://gitlab.com/Salie_ridwaan/tesla-clone) |
+| 📝 **Google Keep Clone** | Full-stack note-taking app — React + Vite, real-time CRUD, dark mode, search & pinning | [GitHub](https://github.com/Salie21/google-keep-clone) · [GitLab](https://gitlab.com/Salie_ridwaan/google-keep-clone) |
+| 🛒 **Urban Threads — Online Store** | E-commerce app with Firebase Auth, Firestore, shopping cart & dynamic product rendering | [GitHub](https://github.com/Salie21/urban-threads) · [GitLab](https://gitlab.com/Salie_ridwaan/urban-threads) |
+| 🎵 **Spotify Clone** | Front-end recreation of the Spotify UI/UX | [GitHub](https://github.com/Salie21/spotify-clone) · [GitLab](https://gitlab.com/Salie_ridwaan/spotify-clone) |
+| ▶️ **YouTube Clone** | Front-end recreation of the YouTube UI/UX | [GitHub](https://github.com/Salie21/youtube-clone) · [GitLab](https://gitlab.com/Salie_ridwaan/youtube-clone) |
 
 > ⚠️ Replace the placeholder repo URLs above with your real GitHub/GitLab links before publishing.
 
@@ -25,3 +25,4 @@
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Salie21&show_icons=true&theme=radical)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Salie21&layout=compact&theme=radical)
+
